@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: crm-chunking-strategy
+
+logging:
+  level:
+    com.rikkei.retail.crm.chunking: DEBUG
+    org.springframework.ai: INFO
